@@ -1,8 +1,21 @@
 {
   "name": "react-native-dash-2",
-  "version": "0.2.3",
+  "version": "0.2.4",
   "description": "Fully customizable and easy to use dash component for React Native",
   "main": "./build/dist/Dash.js",
+  "types": "./build/dist/Dash.d.ts",
+  "exports": {
+    ".": {
+      "types": "./build/dist/Dash.d.ts",
+      "default": "./build/dist/Dash.js"
+    },
+    "./package.json": "./package.json"
+  },
+  "files": [
+    "build/dist",
+    "README.md",
+    "LICENSE"
+  ],
   "repository": "git@github.com:WrathChaos/react-native-dash-2.git",
   "author": "FreakyCoder <kurayogun@gmail.com>",
   "license": "MIT",
@@ -21,6 +34,10 @@
     "ui-lib",
     "rn"
   ],
+  "peerDependencies": {
+    "react": ">=17.0.0",
+    "react-native": ">=0.64.0"
+  },
   "devDependencies": {
     "@commitlint/cli": "^17.1.2",
     "@commitlint/config-conventional": "^17.1.0",
